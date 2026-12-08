@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+/* ========================================
+   1. CSS Variables
+======================================== */
+
+:root {
+  /* Background */
+  --background: #f8efe6;
+  --foreground: #000000;
+
+  /* Surface */
+  --surface: #ffffff;
+  --surface-secondary: #cfcfcf;
+
+  /* Text */
+  --text-primary: #000000;
+  --text-secondary: #818181;
+  --text-muted: #868686;
+
+  /* Brand */
+  --primary: #8b5b2a;
+  --primary-hover: #70471f;
+
+  /* Borders */
+  --border: #363636;
+  --border-light: #cfcfcf;
+
+  /* Neutral */
+  --black: #000000;
+  --white: #ffffff;
+  --gray-100: #f8efe6;
+  --gray-200: #cfcfcf;
+  --gray-300: #868686;
+  --gray-400: #818181;
+  --gray-500: #454545;
+  --gray-600: #373737;
+}
+
+/* ========================================
+   2. Tailwind Theme
+======================================== */
+
+@theme inline {
+  /* Colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-surface: var(--surface);
+  --color-surface-secondary: var(--surface-secondary);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+
+  --color-border: var(--border);
+  --color-border-light: var(--border-light);
+
+  --color-black: var(--black);
+  --color-white: var(--white);
+
+  --color-gray-100: var(--gray-100);
+  --color-gray-200: var(--gray-200);
+  --color-gray-300: var(--gray-300);
+  --color-gray-400: var(--gray-400);
+  --color-gray-500: var(--gray-500);
+  --color-gray-600: var(--gray-600);
+
+  /* Fonts */
+  --font-inter: var(--font-inter);
+  --font-playfair: var(--font-playfair);
+  --font-rampart: var(--font-rampart);
+  --font-montserrat: var(--font-montserrat);
+  --font-poppins: var(--font-poppins);
+
+  --font-sans: var(--font-inter);
+}
+
+/* ========================================
+   3. Global Styles
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ========================================
+   4. Text Selection
+======================================== */
+
+::selection {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+/* ========================================
+   5. Focus
+======================================== */
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
