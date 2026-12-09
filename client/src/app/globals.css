@@ -17,6 +17,7 @@
   --text-primary: #000000;
   --text-secondary: #818181;
   --text-muted: #868686;
+  --font-primary: 'playfair-display';
 
   /* Brand */
   --primary: #8b5b2a;
@@ -75,6 +76,7 @@
   --font-rampart: var(--font-rampart);
   --font-montserrat: var(--font-montserrat);
   --font-poppins: var(--font-poppins);
+  --font-primary: var(--font-primary);
 
   --font-sans: var(--font-inter);
 }
