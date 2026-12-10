@@ -1,14 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 
 import IconButton from "../ui/IconButton";
 import { X } from "lucide-react";
 import { navLinks } from "./navLinks";
 
-import logo from "../../../public/assets/images/logo/poshak-logo.png";
+import Logo from "../ui/Logo";
 
 const MobileSidebar = ({ openMenu, setOpenMenu }) => {
   const pathname = usePathname();
@@ -42,13 +41,9 @@ const MobileSidebar = ({ openMenu, setOpenMenu }) => {
       >
         {/* Sidebar Header */}
         <div className="mb-6 flex items-center justify-between border-b pb-4">
-          <Link
-            href="/"
-            onClick={() => setOpenMenu(false)}
-            aria-label="Homepage"
-          >
-            <Image src={logo} alt="Brand Logo" className="h-8 w-auto" />
-          </Link>
+          <div onClick={() => setOpenMenu(false)}>
+            <Logo />
+          </div>
 
           <IconButton ariaLabel="Close menu" onClick={() => setOpenMenu(false)}>
             <X className="h-6 w-6" />

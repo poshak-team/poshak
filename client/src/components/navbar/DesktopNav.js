@@ -1,13 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 
-import logo from "../../../public/assets/images/logo/poshak-logo.png";
 import { navLinks } from "./navLinks";
 import Button from "../ui/Button";
 import SearchBar from "../ui/SearchBar";
+import Logo from "../ui/Logo";
 
 const DesktopNav = ({ showUserMenu, setShowUserMenu }) => {
   const pathname = usePathname();
@@ -25,9 +24,7 @@ const DesktopNav = ({ showUserMenu, setShowUserMenu }) => {
   return (
     <div className="hidden items-center justify-between py-4 lg:flex">
       {/* Logo */}
-      <Link href="/" aria-label="Homepage">
-        <Image src={logo} alt="Brand Logo" className="h-9 w-auto" />
-      </Link>
+      <Logo />
 
       {/* Navigation */}
       <ul className="flex gap-10">

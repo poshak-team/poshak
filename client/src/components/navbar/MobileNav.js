@@ -5,8 +5,7 @@ import Image from "next/image";
 
 import IconButton from "../ui/IconButton";
 import { Menu } from "lucide-react";
-
-import logo from "../../../public/assets/images/logo/poshak-logo.png";
+import Logo from "../ui/Logo";
 
 const MobileNav = ({ setOpenMenu }) => {
   return (
@@ -17,9 +16,7 @@ const MobileNav = ({ setOpenMenu }) => {
       </IconButton>
 
       {/* Logo */}
-      <Link href="/" aria-label="Homepage">
-        <Image src={logo} alt="Brand Logo" className="h-8 w-auto" priority />
-      </Link>
+      <Logo />
 
       {/* Icons */}
       <div className="flex items-center gap-4"></div>
