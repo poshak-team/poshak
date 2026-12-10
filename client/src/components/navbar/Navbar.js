@@ -30,6 +30,7 @@ const Navbar = () => {
   // Close user menu when navbar is hidden
   useEffect(() => {
     if (!showNavbar) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setShowUserMenu(false);
     }
   }, [showNavbar]);
