@@ -7,6 +7,7 @@ import {
 } from "next/font/google";
 
 import "./globals.css";
+import Navbar from "@/components/navbar/Navbar";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -42,7 +43,8 @@ const poppins = Poppins({
 
 export const metadata = {
   title: "poshak",
-  description: "Online Clothing Store Management System",
+  description:
+    "Shop stylish, everyday, and seasonal clothing online at Poshak. Browse outfits, pick your size, and order easily.",
 };
 
 export default function RootLayout({ children }) {
@@ -58,7 +60,10 @@ export default function RootLayout({ children }) {
         h-full
       `}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <Navbar />
+        <main>{children}</main>
+      </body>
     </html>
   );
 }
