@@ -60,12 +60,12 @@ const ForgotPasswordPage = () => {
             </button>
           </div>
 
-          <a
-            href="#"
+          <Link
+            href={"/reset-password"}
             className="mt-2 inline-block text-[14px] font-medium leading-normal text-[#8d5b2a] underline"
           >
             Reset or create new password
-          </a>
+          </Link>
 
           {/* New Password */}
           <label
