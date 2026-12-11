@@ -12,6 +12,7 @@ export default function RegisterCard() {
       className="
       box-border
       mx-auto
+      mt-20
       w-full
       max-w-167.5
       min-w-0
