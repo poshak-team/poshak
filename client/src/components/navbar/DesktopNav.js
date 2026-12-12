@@ -39,7 +39,9 @@ const DesktopNav = ({ showUserMenu, setShowUserMenu }) => {
 
       <SearchBar />
 
-      <Button>Login</Button>
+      <Link href={"/login"}>
+        <Button>Login</Button>
+      </Link>
     </div>
   );
 };
