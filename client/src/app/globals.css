@@ -7,6 +7,8 @@
 :root {
   /* Background */
   --background: #f8efe6;
+  --background-secondary: #f9f6f1;
+  --background-tertiary: #e5d9ca;
   --foreground: #000000;
 
   /* Surface */
@@ -44,6 +46,8 @@
 @theme inline {
   /* Colors */
   --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+  --color-background-tertiary: var(--background-tertiary);
   --color-foreground: var(--foreground);
 
   --color-surface: var(--surface);
@@ -74,7 +78,7 @@
   --font-playfair: var(--font-playfair);
   --font-rampart: var(--font-rampart);
   --font-montserrat: var(--font-montserrat);
-  --font-poppins: var(--font-poppins);
+  --font-poppins: var(--poppins-font);
 
   --font-sans: var(--font-inter);
 }
@@ -92,7 +96,7 @@ html {
 }
 
 body {
-  background-color: var(--background);
+  background-color: var(--background-secondary);
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
