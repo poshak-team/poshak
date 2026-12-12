@@ -426,8 +426,6 @@ const CategoryPage = () => {
           </div>
         </div>
       </div>
-
-      <div className="h-100 w-[100%] bg-red-200 mt-8"></div>
     </section>
   );
 };
