@@ -245,6 +245,7 @@ const CartPage = () => {
                           <button type="button" aria-label="Edit item">
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
+                              className="dark:stroke-[#f2ebe3]"
                               width="16"
                               height="16"
                               viewBox="0 0 16 16"
