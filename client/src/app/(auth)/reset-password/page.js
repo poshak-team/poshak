@@ -7,7 +7,7 @@ const ResetPasswordPage = () => {
   const [showNewPassword, setshowNewPassword] = useState(false);
   const [showConfirmNewPassword, setshowConfirmNewPassword] = useState(false);
   return (
-    <div className="flex min-h-screen w-full flex-col items-center bg-[#f8efe6] px-4 py-10 md:pb-10 md:pt-28 ">
+    <div className="flex min-h-screen w-full flex-col items-center bg-[#f8efe6] px-4 py-10 md:pb-10 md:pt-18 ">
       <section className="mx-auto w-full max-w-167.5 bg-[#E5D9CB] px-5 pb-12 pt-10 sm:pb-16 sm:pt-14 dark:bg-[#2A2018] sm:px-8 sm:py-8 md:px-12">
         <h1 className="text-center font-['Playfair_Display'] text-2xl font-normal leading-tight text-black sm:text-[32px] text-[28px] dark:text-[#F3E9DD]">
           Reset Password

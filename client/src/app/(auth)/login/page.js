@@ -13,7 +13,7 @@ export default function LoginCard() {
   }
 
   return (
-    <main className=" flex min-h-screen w-full flex-col items-center px-4 py-10 font-['Inter',sans-serif] md:pb-10 md:pt-28">
+    <main className=" flex min-h-screen w-full flex-col items-center px-4 py-10 font-['Inter',sans-serif] md:pb-10 md:pt-18">
       <div className="box-border mx-auto w-full min-w-0 max-w-167.5 min-h-152 lg:h-152 border border-[#C8C8C8] bg-[#E5D9CB] px-4 py-6 sm:px-8 sm:py-8 md:px-12">
         <div className="mx-auto flex h-full w-full min-w-0 flex-col">
           {/* Heading */}
