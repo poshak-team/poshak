@@ -8,7 +8,7 @@ import footer_logo from "../../../public/assets/images/logo/footer-logo.svg";
 
 const Footer = () => {
   return (
-    <footer className="w-full border-t border-stone-200 bg-[#FAF6F1] text-neutral-900">
+    <footer className="w-full border-t border-[#CFCFCF] bg-[#FAF6F1] text-neutral-900">
       <Container>
         {/* Top 4-Column Navigation */}
         <nav
@@ -22,7 +22,7 @@ const Footer = () => {
 
       </Container>
         {/* Bottom Divider & Brand */}
-        <div className="flex flex-col items-center justify-center border-t border-stone-300/80 py-8 text-center">
+        <div className="flex flex-col items-center justify-center border-t border-[#CFCFCF] py-8 text-center">
           <Link href="/" aria-label="Poshak Home" className="mb-3 inline-block">
             <Image
               src={footer_logo}
