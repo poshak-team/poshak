@@ -11,6 +11,7 @@ import {
   ShoppingCart,
 } from "lucide-react";
 import ProductCard from "./_components/ProductCard";
+import Button from "@/components/ui/Button";
 
 const CategoryPage = () => {
   return (
@@ -234,9 +235,11 @@ const CategoryPage = () => {
           </button>
         </div>
       </div>
-      <button className=" mx-auto flex w-fit items-center justify-center gap-[10px] rounded-[10px] border border-[#9F9F9F] bg-[#7B502E] px-5 py-[10px] font-poppins text-[16px] leading-[100%] tracking-normal text-white my-4">
+
+      <Button className="mx-auto flex w-fit items-center justify-center gap-[10px] bg-[#7B502E] my-4">
         View All Flash Deals
-      </button>
+      </Button>
+
       <div className=" mt-1 flex h-[260px] sm:h-[320px] md:h-[362px] w-full items-center justify-center overflow-hidden rounded-[10px] bg-[#E5D9CB]">
         <div className="basis-3/3 sm:basis-1/3">
           <div className="flex w-full flex-col items-start px-8 min-h-50 justify-center gap-3">
@@ -251,9 +254,7 @@ const CategoryPage = () => {
             <p className="font-poppins text-[16px] font-normal leading-[100%] sm:text-[20px]">
               Up to 50% OFF
             </p>
-            <button className="flex w-fit items-center justify-center gap-[10px] bg-[#7B502E] px-5 py-[10px] font-poppins text-[16px] leading-[100%] tracking-normal text-white my-4">
-              SHOP SALE
-            </button>
+            <Button className="bg-[#7B502E] my-2">SHOP SALE</Button>
           </div>
         </div>
         <div className="mx-auto h-full w-full basis-full p-4 sm:basis-2/3">
@@ -282,9 +283,9 @@ const CategoryPage = () => {
         <ProductCard imageUrl="/assets/images/men3.jpg" />
         <ProductCard imageUrl="/assets/images/men4.png" />
       </div>
-      <button className=" mx-auto flex w-fit items-center justify-center gap-[10px] rounded-[10px] border border-[#9F9F9F] bg-[#7B502E] px-5 py-[10px] font-poppins text-[16px] leading-[100%] tracking-normal text-white my-4">
+      <Button className="mx-auto flex w-fit items-center justify-center gap-[10px] bg-[#7B502E] my-4">
         View All Men's Wear
-      </button>
+      </Button>
 
       {/* Women's Collection */}
 
@@ -299,9 +300,9 @@ const CategoryPage = () => {
         <ProductCard imageUrl="/assets/images/women3.jpg" />
         <ProductCard imageUrl="/assets/images/women4.png" />
       </div>
-      <button className=" mx-auto flex w-fit items-center justify-center gap-[10px] rounded-[10px] border border-[#9F9F9F] bg-[#7B502E] px-5 py-[10px] font-poppins text-[16px] leading-[100%] tracking-normal text-white my-4">
+      <Button className="mx-auto flex w-fit items-center justify-center gap-[10px] bg-[#7B502E] my-4">
         View All Women's Wear
-      </button>
+      </Button>
 
       {/* Kid's Collection */}
 
@@ -316,18 +317,19 @@ const CategoryPage = () => {
         <ProductCard imageUrl="/assets/images/kid3.jpg" />
         <ProductCard imageUrl="/assets/images/kid4.png" />
       </div>
-      <button className=" mx-auto flex w-fit items-center justify-center gap-[10px] rounded-[10px] border border-[#9F9F9F] bg-[#7B502E] px-5 py-[10px] font-poppins text-[16px] leading-[100%] tracking-normal text-white my-4">
+      <Button className="mx-auto flex w-fit items-center justify-center gap-[10px] bg-[#7B502E] my-4">
         View All Kid's Wear
-      </button>
+      </Button>
 
       {/* Bag and Cap */}
       <div className="w-fit flex gap-2 mx-auto sm:mx-0">
-        <button className=" mx-auto flex w-fit items-center justify-center gap-[10px] rounded-[10px] border border-[#9F9F9F] bg-[#7B502E] px-5 py-[10px] font-poppins text-[16px] leading-[100%] tracking-normal text-white my-4 hover:bg-white hover:text-[#7B502E] transition-colors duration-200">
+        <Button className="bg-[#7B502E]  my-4 hover:bg-white hover:text-[#7B502E] transition-colors duration-200">
           CAPS
-        </button>
-        <button className=" mx-auto flex w-fit items-center justify-center gap-[10px] rounded-[10px] border border-[#9F9F9F] bg-[#7B502E] px-5 py-[10px] font-poppins text-[16px] leading-[100%] tracking-normal text-white my-4 hover:bg-white hover:text-[#7B502E] transition-colors duration-200">
+        </Button>
+
+        <Button className="bg-[#7B502E]  my-4 hover:bg-white hover:text-[#7B502E] transition-colors duration-200">
           BAGS
-        </button>
+        </Button>
       </div>
       <div className="mt-4 flex flex-wrap sm:flex-nowrap items-start justify-around gap-4">
         <ProductCard imageUrl="/assets/images/cap1.png" />
