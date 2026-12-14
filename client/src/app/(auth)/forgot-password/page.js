@@ -10,7 +10,7 @@ const ForgotPasswordPage = () => {
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
   return (
-    <main className=" flex min-h-screen w-full flex-col items-center bg-[#d4cbc5] px-4 py-10 font-['Inter',sans-serif] md:pb-10 md:pt-28">
+    <main className=" flex min-h-screen w-full flex-col items-center bg-[#d4cbc5] px-4 py-10 font-['Inter',sans-serif] md:pb-10 md:pt-18">
       {/* Card: 670 x 608 on desktop */}
       <section className="w-full max-w-167.5 border border-[#f5eae6] bg-[#f9f6f0] px-5 pb-10 pt-12 sm:min-h-152 sm:px-18.25">
         <form className="mx-auto w-full max-w-130">
