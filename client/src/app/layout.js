@@ -5,6 +5,7 @@ import {
   Montserrat,
   Poppins,
 } from "next/font/google";
+import PageShell from "./_components/PageShell";
 
 import "./globals.css";
 import Navbar from "@/components/navbar/Navbar";
@@ -63,8 +64,7 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full flex flex-col">
         <Navbar />
-        <main className="flex-1 mt-10">{children}</main>
-        <Footer />
+        <PageShell footer={<Footer />}>{children}</PageShell>
       </body>
     </html>
   );
