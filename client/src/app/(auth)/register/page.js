@@ -10,24 +10,24 @@ export default function RegisterCard() {
   return (
     <div
       className="
-      box-border
       mx-auto
-      mt-20
+      flex
       w-full
       max-w-167.5
       min-w-0
       border border-[#C8C8C8]
       bg-[#E5D9CB]
-      px-4 py-6
-      sm:px-8 sm:py-8
-      lg:px-12 lg:py-8
+      sm:px-8 
+      lg:px-12 
+      mt-15
+      py-6
     "
     >
       <div className="mx-auto flex w-full min-w-0 flex-col">
         {/* Heading */}
         <h1
           className="text-center font-['Playfair_Display']
-          text-2xl sm:text-[32px] font-normal leading-tight text-black"
+          text-2xl sm:text-[32px] font-semibold leading-tight text-black"
         >
           Create Your Account
         </h1>
@@ -39,7 +39,7 @@ export default function RegisterCard() {
           Join Poshak and start shopping your favourites
         </p>
 
-        <form action="#" method="post" className="w-full">
+        <form action="#" method="post" className="w-full py-1">
           {/* Full Name */}
           <label
             htmlFor="name"
