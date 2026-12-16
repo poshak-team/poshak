@@ -1,126 +1,82 @@
 @import "tailwindcss";
 
-/* ========================================
-   1. CSS Variables
-======================================== */
-
 :root {
-  /* Background */
-  --background: #f8efe6;
-  --background-secondary: #f9f6f1;
-  --background-tertiary: #e5d9ca;
-  --foreground: #000000;
+  /* Default / Base */
+  --background: #f9f6f1;
+  --foreground: #171717;
 
-  /* Surface */
-  --surface: #ffffff;
-  --surface-secondary: #cfcfcf;
+  /* Brand & Accent */
+  --color-accent: #8b5b2a;
+  --color-accent-warm: #7b502e;
+  --color-accent-tan: #aa876b;
 
-  /* Text */
-  --text-primary: #000000;
-  --text-secondary: #818181;
-  --text-muted: #868686;
-  --font-primary: "playfair-display";
+  /* Backgrounds & Surfaces */
+  --color-bg-main: #f9f6f1;
+  --color-bg-cream: #f8efe6;
+  --color-bg-sand: #f2eee3;
+  --color-bg-linen: #e5d9ca;
+  --color-bg-oat: #e5d9cb;
+  --color-surface-light: #ffffff;
+  --color-surface-muted: #cfcfcf;
+  --color-surface-soft: #d9d9d9;
 
-  /* Brand */
-  --primary: #8b5b2a;
-  --primary-hover: #70471f;
-
-  /* Borders */
-  --border: #363636;
-  --border-light: #cfcfcf;
-
-  /* Neutral */
-  --black: #000000;
-  --white: #ffffff;
-  --gray-100: #f8efe6;
-  --gray-200: #cfcfcf;
-  --gray-300: #868686;
-  --gray-400: #818181;
-  --gray-500: #454545;
-  --gray-600: #373737;
+  /* Text & Borders */
+  --color-ink-black: #000000;
+  --color-ink-dark: #373737;
+  --color-ink-charcoal: #2a2a2a;
+  --color-ink-slate: #454545;
+  --color-border-dark: #363636;
+  --color-border-muted: #8e8e8e;
+  --color-text-muted: #818181;
+  --color-text-subtle: #868686;
+  --color-text-silver: #9f9f9f;
 }
-
-/* ========================================
-   2. Tailwind Theme
-======================================== */
 
 @theme inline {
-  /* Colors */
   --color-background: var(--background);
-  --color-background-secondary: var(--background-secondary);
-  --color-background-tertiary: var(--background-tertiary);
   --color-foreground: var(--foreground);
 
-  --color-surface: var(--surface);
-  --color-surface-secondary: var(--surface-secondary);
+  /* Fonts from layout.js */
+  --font-sans: var(--font-inter), Arial, Helvetica, sans-serif;
+  --font-playfair: var(--font-playfair-display), Georgia, serif;
+  --font-rampart: var(--font-rampart-one), cursive;
+  --font-montserrat: var(--font-montserrat), sans-serif;
+  --font-poppins: var(--font-poppins), sans-serif;
 
-  --color-text-primary: var(--text-primary);
-  --color-text-secondary: var(--text-secondary);
-  --color-text-muted: var(--text-muted);
-
-  --color-primary: var(--primary);
-  --color-primary-hover: var(--primary-hover);
-
-  --color-border: var(--border);
-  --color-border-light: var(--border-light);
-
-  --color-black: var(--black);
-  --color-white: var(--white);
-
-  --color-gray-100: var(--gray-100);
-  --color-gray-200: var(--gray-200);
-  --color-gray-300: var(--gray-300);
-  --color-gray-400: var(--gray-400);
-  --color-gray-500: var(--gray-500);
-  --color-gray-600: var(--gray-600);
-
-  /* Fonts */
-  --font-inter: var(--font-inter);
-  --font-playfair: var(--font-playfair);
-  --font-rampart: var(--font-rampart);
-  --font-montserrat: var(--font-montserrat);
-  --font-poppins: var(--poppins-font);
-  --font-poppins: var(--font-poppins);
-  --font-primary: var(--font-primary);
-
-  --font-sans: var(--font-inter);
+  /* Custom Colors */
+  --color-accent: var(--color-accent);
+  --color-accent-warm: var(--color-accent-warm);
+  --color-accent-tan: var(--color-accent-tan);
+  --color-bg-main: var(--color-bg-main);
+  --color-bg-cream: var(--color-bg-cream);
+  --color-bg-sand: var(--color-bg-sand);
+  --color-bg-linen: var(--color-bg-linen);
+  --color-bg-oat: var(--color-bg-oat);
+  --color-surface-light: var(--color-surface-light);
+  --color-surface-muted: var(--color-surface-muted);
+  --color-surface-soft: var(--color-surface-soft);
+  --color-ink-black: var(--color-ink-black);
+  --color-ink-dark: var(--color-ink-dark);
+  --color-ink-charcoal: var(--color-ink-charcoal);
+  --color-ink-slate: var(--color-ink-slate);
+  --color-border-dark: var(--color-border-dark);
+  --color-border-muted: var(--color-border-muted);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-subtle: var(--color-text-subtle);
+  --color-text-silver: var(--color-text-silver);
 }
 
-/* ========================================
-   3. Global Styles
-======================================== */
-
-* {
-  box-sizing: border-box;
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
 }
 
-html {
-  scroll-behavior: smooth;
-}
 
 body {
-  background-color: var(--background-secondary);
+  background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
+  font-family: var(--font-sans);
 }
-
-/* ========================================
-   4. Text Selection
-======================================== */
-
-::selection {
-  background-color: var(--primary);
-  color: var(--white);
-}
-
-/* ========================================
-   5. Focus
-======================================== */
-
-:focus-visible {
-  outline: 2px solid var(--primary);
-  outline-offset: 3px;
-}
-
 @custom-variant dark (&:where(.dark, .dark *));
