@@ -13,34 +13,32 @@ import Footer from "@/components/footer/Footer";
 
 const inter = Inter({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-inter",
-  display: "swap",
 });
 
 const playfairDisplay = Playfair_Display({
   subsets: ["latin"],
-  variable: "--font-playfair",
-  display: "swap",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-playfair-display",
 });
 
 const rampartOne = Rampart_One({
   subsets: ["latin"],
   weight: "400",
-  variable: "--font-rampart",
-  display: "swap",
+  variable: "--font-rampart-one",
 });
 
 const montserrat = Montserrat({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-montserrat",
-  display: "swap",
 });
 
 const poppins = Poppins({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--poppins-font",
-  display: "swap",
+  variable: "--font-poppins",
 });
 
 export const metadata = {

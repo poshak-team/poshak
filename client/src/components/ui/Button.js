@@ -22,6 +22,10 @@ const Button = ({
   const variants = {
     brand:
       "rounded-[10px] border border-[#454545] bg-[#8B5B2A] text-white hover:opacity-90 focus:ring-[#8B5B2A]",
+    outline:
+      "rounded-[6px] border border-[#d6cfc4] bg-[#faf8f5] text-[#2b2118] hover:bg-[#8B5B2A] hover:border-[#8B5B2A] hover:text-white focus:ring-[#8B5B2A]",
+    ghost:
+      "rounded-[6px] border border-transparent bg-transparent text-[#2b2118] hover:bg-[#efeae1] focus:ring-[#8B5B2A]",
   };
 
   const sizes = {
