@@ -68,11 +68,10 @@
 
 @media (prefers-color-scheme: light) {
   :root {
-    --background: #0a0a0a;
+    --background: #f9f6f1;
     --foreground: #ededed;
   }
 }
-
 
 body {
   background: var(--background);
