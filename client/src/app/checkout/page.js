@@ -13,7 +13,7 @@ const SHIPPING_CHARGE = 100;
 const FREE_SHIPPING_THRESHOLD = 1500; // "Free shipping on orders above Rs. 1500"
 
 
-// The Checkout.svg design charges Rs. 100 shipping even on a Rs. 6,900 order.
+// The Checkout design charges Rs. 100 shipping even on a Rs. 6,900 order.
 // Set to true to really apply the free-shipping rule above.
 const APPLY_FREE_SHIPPING = false;
 
