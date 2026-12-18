@@ -62,6 +62,9 @@ const items = [
     qty: 1,
     inStock: true,
   },
+  
+  
+  
 ];
 
 const CartPage = () => {
@@ -83,7 +86,7 @@ const CartPage = () => {
   //    const { increaseQuantity, decreaseQuantity } = useCartStore.getState();  ----> cartstore method pending//
 
   return (
-    <main className="min-h-168.75 w-full bg-[#f9f6f1] px-4 pb-16 my-10 pt-7.25 font-['Inter',sans-serif] text-black dark:bg-[#1a1613] dark:text-[#f2ebe3] md:px-6">
+    <main className="min-h-[calc(100dvh-64px)] w-full bg-[#f9f6f1] px-4 pb-6 my-8 pt-7.25 font-['Inter',sans-serif] text-black dark:bg-[#1a1613] dark:text-[#f2ebe3] md:px-6">
       <div className="mx-auto w-full max-w-7xl">
         {/* Breadcrumb */}
         <p className="text-[15px] leading-normal sm:text-[17px]">
