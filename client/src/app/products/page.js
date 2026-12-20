@@ -1,15 +1,10 @@
 "use client";
-import { Pagination, A11y, Autoplay } from "swiper/modules";
 
-import { Swiper, SwiperSlide } from "swiper/react";
-
-// Import Swiper styles
-import "swiper/css";
-import "swiper/css/navigation";
-import "swiper/css/pagination";
-import ProductCard from "../products/_components/ProductCard";
-import SwiperNavigation from "../products/_components/SwiperNavigation";
+import ProductCarousel from "@/components/shop/ProductCarousel";
+import Container from "@/components/ui/Container";
+import { MENS_COLLECTION_DROP } from "@/data/categoriesData";
 import { Heart } from "lucide-react";
+// Import Swiper styles
 import Image from "next/image";
 import React, { useState } from "react";
 
@@ -28,8 +23,8 @@ const ProductDetailPage = () => {
   const sizes = ["XS", "S", "M", "L", "XL"];
 
   return (
-    <>
-      <div className="mx-auto mt-10 grid w-[95%] grid-cols-1 gap-8 lg:mt-14 lg:grid-cols-12">
+    <Container>
+      <div className="mx-auto mt-10 grid w-[95%] grid-cols-1 gap-8 lg:mt-14 lg:grid-cols-12 text-black">
         {/* LEFT SIDE - PRODUCT IMAGES */}
         <div className="grid h-fit grid-cols-1 gap-3 sm:grid-cols-[100px_1fr] lg:col-span-7 ">
           {/* THUMBNAIL IMAGES */}
@@ -189,67 +184,10 @@ const ProductDetailPage = () => {
       </div>
       <div className="my-10 mx-auto max-w-[90%] h-full relative">
         {/* Previous Button */}
-
-        <Swiper
-          // install Swiper modules
-          modules={[Pagination, A11y, Autoplay]}
-          spaceBetween={10}
-          slidesPerView={4}
-          pagination={{ clickable: true }}
-          onSwiper={(swiper) => console.log(swiper)}
-          onSlideChange={() => console.log("slide change")}
-          autoplay={{
-            delay: 4000,
-            disableOnInteraction: false,
-          }}
-          loop={true}
-          breakpoints={{
-            320: {
-              slidesPerView: 1,
-              spaceBetween: 10,
-            },
-            640: {
-              slidesPerView: 2,
-              spaceBetween: 15,
-            },
-            1024: {
-              slidesPerView: 3,
-              spaceBetween: 20,
-            },
-            1280: {
-              slidesPerView: 4,
-              spaceBetween: 20,
-            },
-          }}
-        >
-          <SwiperNavigation />
-          <SwiperSlide>
-            <ProductCard imageUrl="/assets/images/men1.png" />
-          </SwiperSlide>
-          <SwiperSlide>
-            <ProductCard imageUrl="/assets/images/men2.png" />
-          </SwiperSlide>
-          <SwiperSlide>
-            <ProductCard imageUrl="/assets/images/men3.jpg" />
-          </SwiperSlide>
-          <SwiperSlide>
-            <ProductCard imageUrl="/assets/images/men4.png" />
-          </SwiperSlide>
-          <SwiperSlide>
-            <ProductCard imageUrl="/assets/images/111.png" />
-          </SwiperSlide>
-          <SwiperSlide>
-            <ProductCard imageUrl="/assets/images/112.png" />
-          </SwiperSlide>
-          <SwiperSlide>
-            <ProductCard imageUrl="/assets/images/113.png" />
-          </SwiperSlide>
-          <SwiperSlide>
-            <ProductCard imageUrl="/assets/images/114.png" />
-          </SwiperSlide>
-        </Swiper>
       </div>
-    </>
+
+      <ProductCarousel products={MENS_COLLECTION_DROP} />
+    </Container>
   );
 };
 
