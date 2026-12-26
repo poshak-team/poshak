@@ -8,6 +8,7 @@ import { X } from "lucide-react";
 import { navLinks } from "./navLinks";
 
 import Logo from "../ui/Logo";
+import CartButton from "../ui/CartButton";
 
 const MobileSidebar = ({ openMenu, setOpenMenu }) => {
   const pathname = usePathname();
@@ -64,6 +65,7 @@ const MobileSidebar = ({ openMenu, setOpenMenu }) => {
               </Link>
             </li>
           ))}
+          <CartButton />
         </ul>
       </aside>
     </div>

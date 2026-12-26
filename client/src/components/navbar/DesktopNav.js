@@ -7,6 +7,7 @@ import { navLinks } from "./navLinks";
 import Button from "../ui/Button";
 import SearchBar from "../ui/SearchBar";
 import Logo from "../ui/Logo";
+import CartButton from "../ui/CartButton";
 
 const DesktopNav = ({ showUserMenu, setShowUserMenu }) => {
   const pathname = usePathname();
@@ -35,6 +36,7 @@ const DesktopNav = ({ showUserMenu, setShowUserMenu }) => {
             </Link>
           </li>
         ))}
+        <CartButton />
       </ul>
 
       <SearchBar />
