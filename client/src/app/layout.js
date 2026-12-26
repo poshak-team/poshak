@@ -10,6 +10,7 @@ import PageShell from "./_components/PageShell";
 import "./globals.css";
 import Navbar from "@/components/navbar/Navbar";
 import Footer from "@/components/footer/Footer";
+import { Providers } from "@/redux/providers";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -61,8 +62,10 @@ export default function RootLayout({ children }) {
       `}
     >
       <body className="min-h-full flex flex-col">
-        <Navbar />
-        <PageShell footer={<Footer />}>{children}</PageShell>
+        <Providers>
+          <Navbar />
+          <PageShell footer={<Footer />}>{children}</PageShell>
+        </Providers>
       </body>
     </html>
   );
