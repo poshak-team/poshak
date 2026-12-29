@@ -61,7 +61,9 @@ export default function RootLayout({ children }) {
       `}
     >
       <body className="min-h-full flex flex-col">
-        <PageShell navbar={<Navbar/>} footer={<Footer />}>{children}</PageShell>
+        <PageShell navbar={<Navbar />} footer={<Footer />}>
+          {children}
+        </PageShell>
       </body>
     </html>
   );

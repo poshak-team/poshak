@@ -61,10 +61,7 @@ const items = [
     variant: "S/Blue",
     qty: 1,
     inStock: true,
-  },
-  
-  
-  
+  }, 
 ];
 
 const CartPage = () => {
@@ -243,9 +240,9 @@ const CartPage = () => {
                         data-label="Action"
                         className="col-span-2 flex items-center justify-between before:text-[12px] before:font-normal before:text-[#6d6d6d] before:content-[attr(data-label)] dark:before:text-[#b5a89b] lg:table-cell lg:border lg:border-[#989898] lg:before:hidden dark:lg:border-[#4a4038]"
                       >
-                        <div className="flex items-center gap-6.25 lg:justify-center">
+                        <div className="flex items-center gap-4 lg:justify-center">
                           <RemoveFromCart />
-                          <button type="button" aria-label="Edit item">
+                          <button type="button" aria-label="Edit item" className="cursor-pointer rounded-md p-1 transition duration-200 hover:scale-110 hover:bg-black/10 active:scale-95 dark:hover:bg-white/15">
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
                               className="dark:stroke-[#f2ebe3]"

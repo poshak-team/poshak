@@ -3,7 +3,7 @@ import React from "react";
 const RemoveFromCart = () => {
     //cartstore pending...
   return (
-    <button type="button" aria-label="Delete item">
+    <button type="button" aria-label="Delete item" className="cursor-pointer rounded-md p-1 transition duration-200 hover:scale-110 hover:bg-black/10 active:scale-95 dark:hover:bg-white/15">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         className="dark:stroke-[#f2ebe3]"
